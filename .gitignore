@@ -1,0 +1,10 @@
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+db.sqlite3
+.idea/
+.vscode/
+# keep the geocode cache out of git if you like; the final stations_geocoded.csv SHOULD be committed
+data/geocode_cache.json
